@@ -1,6 +1,7 @@
 # Unified Dynamic Vacuum Theory (UDVT) – Numerical Code     
 [![Python 3.7+](https://img.shields.io/badge/python-3.7+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0002--9133--0058-green.svg)](https://orcid.org/0009-0002-9133-0058)
 
 This repository contains the **Python implementation** of the **Unified Dynamic Vacuum Theory (UDVT)** – a scalar‑tensor framework embedded in Horndeski gravity that resolves the three major cosmological tensions (Hubble, σ₈, lithium‑7) with a single dimensionless parameter β ≈ 0.0038, and extends to a candidate **Theory of Everything** where particles are topological vacuum excitations, gauge symmetries emerge from phase mismatches, and masses follow from vacuum update rates bounded by the **Myo Limit** (β ≤ 0.01).
 
